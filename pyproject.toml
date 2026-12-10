@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "log-rotation-durability-validator"
+version = "1.0.0"
+description = "Zero-dependency Python reference stack and acceptance validator for durable log rotation"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["log_rotation_validator*"]

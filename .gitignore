@@ -2,3 +2,9 @@ node_modules/
 npm-debug.log*
 coverage/
 .DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.runtime/
+.perf-probe*/
